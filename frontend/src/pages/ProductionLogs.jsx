@@ -200,13 +200,13 @@ export default function ProductionLogs() {
                   </span>
                 </td>
                 <td className="px-3 py-2 whitespace-nowrap text-sm text-gray-400">
-                  {log.startStitch.toLocaleString()}
+                  {(log.startStitch ?? 0).toLocaleString()}
                 </td>
                 <td className="px-3 py-2 whitespace-nowrap text-sm text-gray-400">
-                  {log.endStitch.toLocaleString()}
+                  {(log.endStitch ?? 0).toLocaleString()}
                 </td>
                 <td className="px-3 py-2 whitespace-nowrap text-sm font-semibold text-green-400">
-                  {log.totalStitches.toLocaleString()}
+                  {(log.totalStitches ?? 0).toLocaleString()}
                 </td>
                 <td className="px-3 py-2 whitespace-nowrap text-sm">
                   <div className="flex gap-1">

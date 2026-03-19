@@ -94,11 +94,11 @@ const realDesigns = {
 
 const realProductionLogs = {
   getAll: (page = 1, machineId = '', shift = '') => 
-    client.get(`/productionlogs?page=${page}&machineId=${machineId}&shift=${shift}`),
-  getOne: (id) => client.get(`/productionlogs/${id}`),
-  create: (data) => client.post('/productionlogs', data),
-  update: (id, data) => client.put(`/productionlogs/${id}`, data),
-  delete: (id) => client.delete(`/productionlogs/${id}`)
+    client.get(`/production-logs?page=${page}&machineId=${machineId}&shift=${shift}`),
+  getOne: (id) => client.get(`/production-logs/${id}`),
+  create: (data) => client.post('/production-logs', data),
+  update: (id, data) => client.put(`/production-logs/${id}`, data),
+  delete: (id) => client.delete(`/production-logs/${id}`)
 }
 
 const realEmployees = {
